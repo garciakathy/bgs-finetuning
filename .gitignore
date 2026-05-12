@@ -1,6 +1,3 @@
-# Large data folder
-/data
-
 # Large model checkpoints
 /data/interim/checkpoints/
 
