@@ -1,0 +1,28 @@
+# Large data folder
+/data
+
+# Large model checkpoints
+/data/interim/checkpoints/
+
+# Secrets
+*.json
+
+# Logs
+/logs
+
+# MI
+/mi
+
+# OOD reference data (UCF-101 + SocialGNN clone, ~14 GB)
+/OOD
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS junk
+.DS_Store
+
+# Editor / tool state
+.idea/
