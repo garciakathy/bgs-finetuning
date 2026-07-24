@@ -1,0 +1,10 @@
+==> Target: /home/kgarci18/data/sim-judg/finetuning/k400/data (1332876GB free)
+==> Fetching shard list and annotations
+    20 shards to fetch
+==> Downloading with 8 parallel streams (resumable)
+==> Verifying archives
+==> Extracting with 8 parallel streams
+==> Done: 19881 clips in /home/kgarci18/data/sim-judg/finetuning/k400/data/val
+    Annotations: /home/kgarci18/data/sim-judg/finetuning/k400/data/annotations/val.csv
+    Expect ~19,000-19,900 clips; well below that means extraction was incomplete.
+    Once verified: rm -rf /home/kgarci18/data/sim-judg/finetuning/k400/data/tars   # reclaims ~31GB
