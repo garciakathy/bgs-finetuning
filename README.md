@@ -8,14 +8,14 @@ We fine-tune video encoders (TimeSformer, V-JEPA 2/2.1) on human similarity judg
 
 ## Citation
 
-> **TODO — paper not yet published. Replace this stub with the final citation when available.**
-
 ```bibtex
-@article{TODO_citation_key,
-  title   = {Aligning Video Models with Human Social Judgments via Behavior-Guided Fine-Tuning},
-  author  = {TODO: full author list},
-  journal = {TODO: venue (preprint: arXiv:2510.01502)},
-  year    = {TODO}
+@inproceedings{garcia2026bgs,
+  title     = {Behavioral Geometric Supervision Aligns Video Foundation Models with Human Social Perception},
+  author    = {Garcia, Kathy and Isik, Leyla},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026},
+  note      = {Oral},
+  url       = {https://arxiv.org/abs/2510.01502}
 }
 ```
 
